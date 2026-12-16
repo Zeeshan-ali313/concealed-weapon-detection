@@ -1,6 +1,18 @@
+
 # Software-Based Dual-Modal Sensor Fusion for Concealed Weapon Detection using Physics-Informed Synthetic Data
 
 ## Concealed Weapon Detection Console
+
+## Project Overview
+
+This project presents a software-based dual-modal sensor fusion system for concealed weapon detection. It combines RGB camera-based object detection with infrared thermal sensing to support more reliable detection decisions and reduce false alarms.
+
+The system uses a YOLO11n object detection model to identify weapon-shaped objects, while an MLX90614 infrared temperature sensor connected to an ESP32 provides thermal readings. A sensor-fusion mechanism combines the outputs from both modalities to determine the system's final detection status.
+
+The project also explores the use of physics-informed synthetic data as part of its research approach.
+
+Live RGB + thermal sensor fusion for concealed weapon detection, running entirely in the browser.
+
 
 Live RGB + thermal sensor fusion for concealed weapon detection, running entirely in the browser.
 Final Year Project, Department of Computer Systems Engineering, MUST (2022–2026).
