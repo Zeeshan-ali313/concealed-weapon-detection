@@ -1,4 +1,6 @@
-# Concealed Weapon Detection Console
+# Software-Based Dual-Modal Sensor Fusion for Concealed Weapon Detection using Physics-Informed Synthetic Data
+
+## Concealed Weapon Detection Console
 
 Live RGB + thermal sensor fusion for concealed weapon detection, running entirely in the browser.
 Final Year Project, Department of Computer Systems Engineering, MUST (2022–2026).
