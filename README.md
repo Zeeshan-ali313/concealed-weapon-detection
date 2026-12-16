@@ -13,9 +13,15 @@ The project also explores the use of physics-informed synthetic data as part of 
 
 Live RGB + thermal sensor fusion for concealed weapon detection, running entirely in the browser.
 
-
-Live RGB + thermal sensor fusion for concealed weapon detection, running entirely in the browser.
 Final Year Project, Department of Computer Systems Engineering, MUST (2022–2026).
+
+## Project Information
+
+- **Project Type:** Bachelor Final Year Project
+- **Degree:** BS Computer Systems Engineering
+- **Department:** Computer Systems Engineering
+- **University:** Mirpur University of Science and Technology (MUST), AJK, Pakistan
+- **Project Domain:** Computer Vision, Artificial Intelligence, and Sensor Fusion
 
 **Live site:** https://umanzafar.github.io/weapon-detection-fyp/ · **Console:** https://umanzafar.github.io/weapon-detection-fyp/console.html
 
