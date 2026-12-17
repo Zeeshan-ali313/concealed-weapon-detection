@@ -23,7 +23,7 @@ Final Year Project, Department of Computer Systems Engineering, MUST (2022–202
 - **University:** Mirpur University of Science and Technology (MUST), AJK, Pakistan
 - **Project Domain:** Computer Vision, Artificial Intelligence, and Sensor Fusion
 
-**Live site:** https://umanzafar.github.io/weapon-detection-fyp/ · **Console:** https://umanzafar.github.io/weapon-detection-fyp/console.html
+**Live site:** https://zeeshan-ali313.github.io/concealed-weapon-detection/ · **Console:** https://zeeshan-ali313.github.io/concealed-weapon-detection/console.html
 
 A webcam finds weapon-shaped objects with a YOLO11n detector; an MLX90614 infrared sensor on an
 ESP32 reads their temperature. The alarm fires only when both agree, so a finger shaped like a gun
